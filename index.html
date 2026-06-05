@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Anniversary | Premium Love Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-inner">
+      <div class="typewriter" id="typewriterText"></div>
+      <div class="loading-subtitle">A handcrafted digital gift for our forever.</div>
+      <button class="enter-button" id="enterButton">Open the story</button>
+    </div>
+  </div>
+
+  <div class="page-shell" id="pageShell">
+    <div class="floating-elements">
+      <span class="heart heart-1"></span>
+      <span class="heart heart-2"></span>
+      <span class="heart heart-3"></span>
+      <span class="spark spark-1"></span>
+      <span class="spark spark-2"></span>
+      <span class="spark spark-3"></span>
+    </div>
+
+    <header class="hero-section" id="hero">
+      <div class="hero-content" data-aos="fade-up">
+        <p class="eyebrow">Happy Anniversary</p>
+        <h1>Happy Anniversary My Love</h1>
+        <p class="hero-copy">A cinematic celebration of every tender moment we’ve shared.<br>From our first hello to forever.</p>
+
+        <div class="counter-block" id="anniversaryCounter">
+          <div class="count-card"><span class="count-value" id="counterYears">0</span><span>Years</span></div>
+          <div class="count-card"><span class="count-value" id="counterMonths">0</span><span>Months</span></div>
+          <div class="count-card"><span class="count-value" id="counterDays">0</span><span>Days</span></div>
+        </div>
+        <button class="hero-button" id="openStoryBtn">Open Our Story</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="section scrapbook-section" id="scrapbook" data-aos="fade-up">
+        <div class="section-header">
+          <p class="eyebrow">Scrapbook Gallery</p>
+          <h2>Moments scattered like cherished polaroids</h2>
+        </div>
+        <div class="scrapbook-grid">
+          <article class="polaroid" tabindex="0" data-media="assets/images/polaroid-1.jpg">
+            <div class="photo"></div>
+            <div class="caption"><strong>First Date</strong><span>Our first evening under the stars.</span></div>
+          </article>
+          <article class="polaroid" tabindex="0" data-media="assets/images/polaroid-2.jpg">
+            <div class="photo"></div>
+            <div class="caption"><strong>Vintage Roadtrip</strong><span>Golden sunsets and endless laughter.</span></div>
+          </article>
+          <article class="polaroid" tabindex="0" data-media="assets/images/polaroid-3.jpg">
+            <div class="photo"></div>
+            <div class="caption"><strong>Secret Letters</strong><span>Words tucked between our hearts.</span></div>
+          </article>
+          <article class="polaroid" tabindex="0" data-media="assets/images/polaroid-4.jpg">
+            <div class="photo"></div>
+            <div class="caption"><strong>Midnight Dance</strong><span>The night felt endless, just like us.</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="timeline" data-aos="fade-up">
+        <div class="section-header">
+          <p class="eyebrow">Love Story Timeline</p>
+          <h2>The journey of our most precious moments</h2>
+        </div>
+        <div class="timeline-line"></div>
+        <div class="timeline-items">
+          <article class="timeline-item" data-aos="fade-right">
+            <span class="timeline-date">14 May 2021</span>
+            <div class="timeline-card">
+              <div class="timeline-thumb"></div>
+              <div>
+                <h3>First chance encounter</h3>
+                <p>We met in a quiet coffee shop and the world began to feel a little softer.</p>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item" data-aos="fade-left">
+            <span class="timeline-date">22 December 2021</span>
+            <div class="timeline-card">
+              <div class="timeline-thumb"></div>
+              <div>
+                <h3>Winter letter exchange</h3>
+                <p>Carefully written words turned into a promise we both whispered silently.</p>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item" data-aos="fade-right">
+            <span class="timeline-date">05 June 2022</span>
+            <div class="timeline-card">
+              <div class="timeline-thumb"></div>
+              <div>
+                <h3>Our first anniversary</h3>
+                <p>We celebrated the first year with a candlelit dinner and a future full of hope.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section video-section" id="video" data-aos="fade-up">
+        <div class="section-header">
+          <p class="eyebrow">Memory Video</p>
+          <h2>Vintage film frame with our sweetest moments</h2>
+        </div>
+        <div class="video-frame">
+          <div class="vhs-overlay"></div>
+          <video autoplay muted loop playsinline id="memoryVideo" poster="assets/images/video-poster.jpg">
+            <source src="assets/videos/memory.mp4" type="video/mp4">
+            <!-- EDIT: replace with your own video file -->
+          </video>
+          <div class="video-caption">Every frame is a memory held close to our hearts.</div>
+        </div>
+      </section>
+
+      <section class="section reasons-section" id="reasons" data-aos="fade-up">
+        <div class="section-header">
+          <p class="eyebrow">Reasons I Love You</p>
+          <h2>A collection of heartfelt reasons</h2>
+        </div>
+        <div class="reasons-grid">
+          <article class="reason-card" data-aos="fade-up" data-aos-delay="100">
+            <h3>You make every day cinematic.</h3>
+            <p>Your presence turns ordinary moments into unforgettable scenes.</p>
+          </article>
+          <article class="reason-card" data-aos="fade-up" data-aos-delay="200">
+            <h3>Your kindness is timeless.</h3>
+            <p>Every gesture from you feels warm, tender, and beautifully real.</p>
+          </article>
+          <article class="reason-card" data-aos="fade-up" data-aos-delay="300">
+            <h3>You are my safe place.</h3>
+            <p>In your arms, I find comfort, courage, and the promise of forever.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section letter-section" id="letter" data-aos="fade-up">
+        <div class="section-header">
+          <p class="eyebrow">Love Letter</p>
+          <h2>A digital envelope for a timeless love note</h2>
+        </div>
+        <div class="letter-container">
+          <div class="envelope" id="envelopeCard">
+            <div class="envelope-top"></div>
+            <div class="envelope-body">
+              <p class="letter-preview">Click to open the love letter.</p>
+            </div>
+          </div>
+          <div class="letter-sheet" id="letterSheet">
+            <div class="letter-text">
+              <p>My darling,</p>
+              <p>Every day with you feels like a beautifully wrapped gift. I cherish the way you look at me, the way you listen, and the way you make the world feel gentle.</p>
+              <p>With you, I know love is not just a feeling — it’s a story we write together with every laugh, every quiet moment, and every shared dream.</p>
+              <p>Forever isn’t long enough with you.</p>
+              <p>— Always yours.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section music-section" id="music" data-aos="fade-up">
+        <div class="section-header">
+          <p class="eyebrow">Music</p>
+          <h2>A vinyl player for the soundtrack of us</h2>
+        </div>
+        <div class="player-card">
+          <div class="vinyl-container" id="vinylDisc"></div>
+          <div class="player-info">
+            <strong>Romantic Vinyl</strong>
+            <p>Soft piano, warm strings, and the sound of your name in every note.</p>
+            <div class="music-controls">
+              <button id="playPauseBtn">Play</button>
+              <button id="muteBtn">Unmute</button>
+              <span id="trackStatus">Paused</span>
+            </div>
+          </div>
+        </div>
+        <audio id="loveAudio" src="assets/music/romance-track.mp3" autoplay muted loop></audio>
+      </section>
+
+      <section class="section final-section" id="final" data-aos="fade-up">
+        <div class="final-hero">
+          <div class="final-overlay"></div>
+          <div class="final-copy">
+            <h2>Forever isn't long enough with you.</h2>
+            <p>Thank you for being my greatest adventure and my sweetest home.</p>
+            <button class="hero-button" id="replayBtn">Replay the Experience</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
